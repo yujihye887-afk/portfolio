@@ -38,6 +38,15 @@
       "ai": ["Claude Code (MCP · 서브에이전트)", "BigQuery", "Gemini"],
       "url": "https://my-window-pj87mk7t1-edate9.vercel.app/",
       "img": "img/w4-토.png"
+    },
+    {
+      "week": 5,
+      "title": "지표 사전",
+      "line": "지표마다 정의서 한 장(분자 · 분모 · 기간 · 제외 · 버린 정의와 이유)을 두고, 지표 카드와 운영 회의 대시보드가 그 정의서대로만 계산합니다. 계산은 브라우저 안에서 돌고 데이터는 밖으로 나가지 않습니다",
+      "judgment": "",
+      "ai": ["Claude Code (MCP · 스킬)", "DuckDB-WASM"],
+      "url": "https://metric-dictionary-five.vercel.app/",
+      "img": "img/w5.png"
     }
   ],
   "proposal": null
