@@ -78,14 +78,14 @@
     {
       "week": 7,
       "title": "주간 리뷰와 AI 제안 대시보드",
-      "line": "대시보드에서 «AI 제안 받기» 버튼을 누르면 이 PC의 Claude Code가 후보 계산 결과만 읽고 제안을 써 주고, «이 계획으로 진행»을 누르면 승인한 제안으로 제안 대시보드가 열립니다",
+      "line": "대시보드에서 «AI 제안 받기» 버튼을 누르면 이 PC의 Claude Code가 후보 계산 결과만 읽고 제안을 써 주고, «이 계획으로 진행»을 누르면 승인한 제안으로 제안 대시보드가 열립니다 — https://my-analytics-site-vert.vercel.app/proposal/",
       "judgment": "12월 목표까지 2,792만 원이 모자라서, 지난 일부 고객 시험(EXP-003)으로 비율이 확인된 첫 구매 쿠폰 배너(695만 원, 부족분의 24.9%)를 골랐다. 두 방안은 같은 주문을 겹쳐 셀 수 있어 금액을 합치지 않았고, 이 방안만으로는 목표에 닿지 않는다.",
       "ai": [
         "Claude Code",
         "Playwright",
         "Vercel"
       ],
-      "url": "",
+      "url": "https://my-analytics-site-vert.vercel.app/proposal/",
       "img": "img/w7.png"
     }
   ],
