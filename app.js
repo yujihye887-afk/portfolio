@@ -19,7 +19,7 @@
           <div class="judge"><b>내가 내린 판단</b>${esc(c.judgment)}</div>
           <div class="ai">${(c.ai || []).map(a => `<span>${esc(a)}</span>`).join("")}</div>
           ${c.url ? `<a class="go" href="${esc(c.url)}" target="_blank" rel="noopener">써 보기 →</a>`
-                  : `<span class="go off">링크를 넣으십시오</span>`}
+                  : ""}
         </div>
       </article>` : `
       <article class="card empty"><div class="noimg">${i + 1}주</div>
